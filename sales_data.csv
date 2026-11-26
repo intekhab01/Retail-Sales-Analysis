@@ -1,0 +1,13 @@
+Order_ID,Product,Category,Price,Quantity,City
+101,T-Shirt,Clothing,500,2,Delhi
+102,Shoes,Footwear,1500,1,Mumbai
+103,Jeans,Clothing,1200,2,Patna
+104,Watch,Accessories,800,3,Delhi
+105,Shoes,Footwear,1500,2,Mumbai
+106,T-Shirt,Clothing,500,4,Patna
+107,Watch,Accessories,800,1,Mumbai
+108,Jeans,Clothing,1200,1,Delhi
+109,Shoes,Footwear,1500,3,Patna
+110,T-Shirt,Clothing,500,2,Mumbai
+111,Watch,Accessories,800,2,Patna
+112,Jeans,Clothing,1200,3,Mumbai
